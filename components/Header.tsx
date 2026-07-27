@@ -28,6 +28,14 @@ export function Header() {
                     >
                         Биография
                     </Link>
+                    <Link
+                        href="/stats"
+                        className={pathname === "/stats"
+                            ? "flex text-red-500 cursor-default text-lg font-semibold tracking-tight px-4"
+                            : "flex text-lg font-semibold tracking-tight px-4 hover:text-red-500"}
+                    >
+                        Статистика
+                    </Link>
                 </div>
                 <ThemeToggle />
             </div>
